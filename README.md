@@ -50,6 +50,8 @@ If you use this code as a base for your own project, please give credit where it
 - `handleYesClick()`: Redirects the user to `yes_page.html`.
 
 ---
+#Creator
+<h3>find me @<a href="https://www.instagram.com/de._.hacker/">Mwask</a></h3>
 
 ## License 📄
 
